@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+*.exe
+# Çalışma verileri (kayıtlar, kişisel kurallar) depoya girmesin
+takip.db
+*.log
+islem_gunlugu.csv
+hafiza.json
+yoksay.json
+uygulama.json
+plan.json
+tarama_raporu.md

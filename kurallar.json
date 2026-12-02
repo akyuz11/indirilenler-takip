@@ -1,0 +1,216 @@
+{
+  "kontrol_araligi_sn": 3,
+  "bildirim": true,
+  "atla": {
+    "dosyalar": [
+      "desktop.ini",
+      "thumbs.db"
+    ],
+    "uzantilar": [
+      ".crdownload",
+      ".part",
+      ".partial",
+      ".tmp",
+      ".opdownload",
+      ".download"
+    ],
+    "on_ekler": [
+      "~$"
+    ]
+  },
+  "ebys": {
+    "kaynak": "ebys.balikesir.edu.tr",
+    "klasor": "EBYS",
+    "program_uzantilari": [
+      ".exe",
+      ".msi"
+    ],
+    "_aciklama": "Kurallar yukaridan asagi sirayla denenir, ilk eslesen kullanilir. Anahtarlar belgenin GONDEREN blogunda (antet + 'Bilgi icin / Adres / e-Posta') aranir.",
+    "kurallar": [
+      {
+        "klasor": "EBYS-FBE",
+        "anahtarlar": [
+          "Fen Bilimleri Enstitüsü",
+          "baufbe@",
+          "fbe.balikesir"
+        ]
+      },
+      {
+        "klasor": "EBYS_AltinolukMYO",
+        "anahtarlar": [
+          "Altınoluk Meslek Yüksekokulu",
+          "altinolukmyo@"
+        ]
+      },
+      {
+        "klasor": "EBYS-EEM-Bolum",
+        "anahtarlar": [
+          "Elektrik Elektronik Mühendisliği Bölüm",
+          "eee@balikesir",
+          "Mühendislik Fakültesi Dekanlığı",
+          "info_mf@",
+          "Mühendislik ve Mimarlık Fakültesi"
+        ]
+      },
+      {
+        "klasor": "EBYS-Rektorluk",
+        "anahtarlar": [
+          "Genel Sekreterlik",
+          "Personel Daire Başkanlığı"
+        ]
+      }
+    ],
+    "eslesmezse": "EBYS-Diger"
+  },
+  "claude": {
+    "klasor": "Claude_Artifacts",
+    "kaynaklar": [
+      "claude.ai",
+      "claude.com",
+      "claudeusercontent.com"
+    ],
+    "hesap_disa_aktarim_klasoru": "_Hesap_Disa_Aktarim",
+    "hesap_disa_aktarim_kaliplari": [
+      "^conversations-\\d+\\.zip$",
+      "^memories-\\d+\\.zip$",
+      "^projects-\\d+\\.zip$",
+      "^manifest-.*\\.json$"
+    ],
+    "sorulacak_uzantilar": [
+      ".pptx",
+      ".html",
+      ".mp4",
+      ".md",
+      ".docx"
+    ],
+    "atilacak_ekler": [
+      "son",
+      "guncel",
+      "duzeltilmis",
+      "onizleme",
+      "cevrimdisi"
+    ],
+    "konu_kelime_sayisi": 4,
+    "ipucu_imzalari": [
+      "claude",
+      "pptxgenjs",
+      "python-pptx",
+      "python-docx",
+      "openpyxl",
+      "un-named",
+      "steve canny",
+      "reportlab",
+      "headlesschrome",
+      "linux_x86_64",
+      "libreoffice"
+    ]
+  },
+  "makaleler": {
+    "klasor": "Makaleler",
+    "kaynaklar": [
+      "mdpi.com",
+      "sciencedirect.com",
+      "elsevier.com",
+      "ieee.org",
+      "springer.com",
+      "link.springer.com",
+      "wiley.com",
+      "tandfonline.com",
+      "scholar.google",
+      "researchgate.net",
+      "arxiv.org",
+      "nature.com",
+      "frontiersin.org",
+      "hindawi.com",
+      "iopscience.iop.org",
+      "acs.org",
+      "sagepub.com",
+      "dergipark.org.tr"
+    ],
+    "dosya_kaliplari": [
+      "^1-s2\\.0-.*\\.pdf$",
+      "^(applsci|sensors|energies|electronics|sustainability|materials|processes)-[\\d-]+.*\\.pdf$"
+    ]
+  },
+  "turler": {
+    "Resimler": [
+      ".jpg",
+      ".jpeg",
+      ".png",
+      ".webp",
+      ".gif",
+      ".heic",
+      ".svg",
+      ".bmp",
+      ".tif",
+      ".tiff"
+    ],
+    "Sunumlar": [
+      ".ppt",
+      ".pptx",
+      ".pps",
+      ".ppsx",
+      ".odp"
+    ],
+    "Videolar": [
+      ".mp4",
+      ".mov",
+      ".avi",
+      ".mkv",
+      ".webm",
+      ".wmv",
+      ".m4v"
+    ],
+    "Belgeler": [
+      ".pdf",
+      ".doc",
+      ".docx",
+      ".txt",
+      ".md",
+      ".udf",
+      ".rtf",
+      ".odt"
+    ],
+    "Tablolar": [
+      ".xls",
+      ".xlsx",
+      ".xlsm",
+      ".csv",
+      ".ods"
+    ],
+    "Web_Sayfalari": [
+      ".html",
+      ".htm"
+    ],
+    "Arsivler": [
+      ".zip",
+      ".rar",
+      ".7z",
+      ".tar",
+      ".gz"
+    ],
+    "Programlar": [
+      ".exe",
+      ".msi",
+      ".msix",
+      ".winmd"
+    ]
+  },
+  "kopyalar_klasoru": "_Kopyalar",
+  "diger_klasoru": "Diger",
+  "bekleme_sn": 300,
+  "kokte_birak_uzantilar": [
+    ".exe",
+    ".msi",
+    ".msix",
+    ".zip",
+    ".rar",
+    ".7z"
+  ],
+  "kaynak_klasorleri": {
+    "obs.balikesir.edu.tr": "Belgeler/OBS",
+    "kalitedata.balikesir.edu.tr": "Belgeler/Kalite"
+  },
+  "kaynak_adlari": {},
+  "_aciklama_yeni": "bekleme_sn: yeni dosya taşınmadan önce kökte bekleme süresi (saniye). kokte_birak_uzantilar: hiç taşınmayan türler. kaynak_klasorleri: alan adına göre özel klasör. kaynak_adlari: panelde gösterilecek kaynak adları, ör. {\"waveshare.com\": \"Waveshare\"}"
+}
